@@ -1,0 +1,2 @@
+# amanda
+project akhir semester 
